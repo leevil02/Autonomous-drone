@@ -2,7 +2,7 @@
 
 A 3-inch micro quadcopter built for experimental autonomous flight. It runs ArduPilot (ArduCopter) on an STM32F405 flight controller, with GPS and compass for navigation and an 868 MHz ExpressLRS radio link.
 
-<img width="1600" height="1586" alt="WhatsApp Image 2026-12-29 at 22 25 53" src="https://github.com/user-attachments/assets/be0bc79b-0655-4052-917d-1a9569ded15f" />
+<img width="1300" height="1286" alt="WhatsApp Image 2026-12-29 at 22 25 53" src="https://github.com/user-attachments/assets/be0bc79b-0655-4052-917d-1a9569ded15f" />
 
 
 ## Status
