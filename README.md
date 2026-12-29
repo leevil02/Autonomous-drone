@@ -38,12 +38,11 @@ The quadcopter is assembled, its wiring and sensor links are tested, and the ini
 ## Software setup
 
 - **Firmware:** ArduCopter, `SpeedyBeeF405v4` target, flashed and configured with Mission Planner
-- **Receiver UART:** `SERIALn_PROTOCOL = 23` (RC input)
-- **GPS UART:** `SERIALn_PROTOCOL = 5` (GPS)
+- **Receiver UART:** `SERIAL2_PROTOCOL = 23` (RC input)
+- **GPS UART:** `SERIAL6_PROTOCOL = 5` (GPS)
 - **Motor output:** DShot
 - **Calibration:** accelerometer, compass and radio
 
-`n` is the ArduPilot serial port number for that UART.
 
 ## Next steps
 
