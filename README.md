@@ -53,7 +53,7 @@ The quadcopter is assembled, its wiring and sensor links are tested, and the ini
 
 ## Documentation
 
-The full build report is in [`main.tex`](main.tex).
+The full build report is in [`Drone.pdf`](main.tex).
 
 ## Author
 
